@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build outputs
+*.log
+npm-debug.log*
+yarn-error.log*
